@@ -1,7 +1,7 @@
 ## Requirements
-> Python 3.10+
-> Notepad++ (Optional)
-> Winget
+- Python 3.10+
+- Notepad++ (Optional)
+- Winget
 
 ## Installation (Windows Winget)
 > Guide created by pullchocks
