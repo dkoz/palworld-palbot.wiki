@@ -14,7 +14,7 @@ winget install --id Git.Git
 ```
 2. Make a directory for your bot.
 ```
-mkdir "C:\thebot"; cd "C:\thebot"
+mkdir "C:\palbot"; cd "C:\palbot"
 ```
 3. Clone the repository.
 ```
