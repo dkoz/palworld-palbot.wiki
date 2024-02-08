@@ -13,6 +13,7 @@ sudo apt install python3.10 python3.10-venv python3.10-dev git virtualenv nano
 1. Create a new user and switch to it.a
 ```
 sudo adduser palbot
+sudo usermod -aG sudo palbot
 su - palbot
 ```
 2. Clone the Palworld bot repository with the following commands
