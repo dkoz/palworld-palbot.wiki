@@ -49,3 +49,13 @@ This bot supports multiple servers. You do not need to utilize all the features 
     }
 }
 ```
+## What is a watchdog application?
+A watchdog application is a specialized software tool that monitors the status of your server application to ensure it is running correctly. If the script detects that the server has stopped, crashed, or is not responding, it will automatically restart the application to minimize downtime. This is crucial for maintaining server availability, especially for scheduled restarts, as it ensures the server is promptly brought back online without manual intervention. The use of a watchdog script is essential for automated server management processes, providing a fail-safe to keep the server operational.
+
+**Examples of Watchdog Applications**:
+ - TCAdmin
+ - Pterodactyl
+ - CubeCoders AMP
+ - Systemd
+ - Windows Task Scheduler
+ - Docker
