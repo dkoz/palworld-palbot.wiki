@@ -1,7 +1,7 @@
 Welcome to the palworld-bot wiki!
 
 ## Configuring your `config.json
-This bot supports multiple servers. You do not need to utilize all the features the bot has to offer, so I'll provide a full configuration and a basic configuration.
+This bot supports multiple servers. You do not need to utilize all the features the bot has to offer, so I'll provide a full and basic configuration.
 
 **Basic Configuration**:
  - `Server Name`: Just the name in the configuration and embeds.
