@@ -20,10 +20,13 @@ This bot supports multiple servers. You do not need to utilize all the features 
 }
 ```
 ## Advanced Configuration
+**Additional Configuration:**
  - `QUERY_CHANNEL`: Channel ID that will post server query information.
  - `CONNECTION_CHANNEL`: Channel ID that will post the server connection logs.
  - `SERVER_PORT`: The connection port that will display in the query embed.
+
 **Shutdown Configuration**:
+> This does require a watchdog script for your server!
  - `enabled`: True/False statement for server shutdown schedule.
  - `times`: Set restart times based on the 24 hour clock.
  - `timezone`: Set your [timezone](https://gist.github.com/heyalexej/8bf688fd67d7199be4a1682b3eec7568) for the 24 hour clock.
