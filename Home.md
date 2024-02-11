@@ -1,9 +1,9 @@
 Welcome to the palworld-bot wiki!
 
 ## Configuring your `config.json
-This bot supports multiple servers. You do not need to utilize all the features the bot has to offer, so I'll provide a full and basic configuration.
+This bot supports multiple servers. You do not need to utilize all the features the bot has to offer. I will provide a basic and full feature configuration.
 
-**Basic Configuration**:
+## Basic Configuration
  - `Server Name`: Just the name in the configuration and embeds.
  - `RCON_HOST`: The IP that connects to your game server.
  - `RCON_PORT`: The port assigned to your server for RCON user.
@@ -19,7 +19,7 @@ This bot supports multiple servers. You do not need to utilize all the features 
     }
 }
 ```
-**Advanced Configuration**:
+## Advanced Configuration
  - `QUERY_CHANNEL`: Channel ID that will post server query information.
  - `CONNECTION_CHANNEL`: Channel ID that will post the server connection logs.
  - `SERVER_PORT`: The connection port that will display in the query embed.
