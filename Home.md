@@ -24,6 +24,7 @@ This bot supports multiple servers. You do not need to utilize all the features 
  - `QUERY_CHANNEL`: Channel ID that will post server query information.
  - `CONNECTION_CHANNEL`: Channel ID that will post the server connection logs.
  - `SERVER_PORT`: The connection port that will display in the query embed.
+ - `WHITELIST_ENABLED`: True/False statement for enabling the whitelist.
 
 **Shutdown Configuration**:
 > This does require a watchdog script for your server!
@@ -39,7 +40,8 @@ This bot supports multiple servers. You do not need to utilize all the features 
             "RCON_PASS": "rcon_password",
             "SERVER_PORT": 8211,
             "QUERY_CHANNEL": 123456789,
-            "CONNECTION_CHANNEL": 123456789
+            "CONNECTION_CHANNEL": 123456789,
+            "WHITELIST_ENABLED": true
         }
     },
     "SHUTDOWN_SCHEDULE": {
