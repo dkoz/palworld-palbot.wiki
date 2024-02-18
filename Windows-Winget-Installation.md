@@ -43,4 +43,26 @@ notepad data/config.json
 python main.py
 ```
 
+## Updating the Bot
+1. Pull the latest update using git in Powershell.
+> Use `⊞ Win + R` keys to open the `Run` window, then type `Powershell`.
+```
+cd C:\palbot\palworld-bot
+git pull
+```
+2. Run the virtual environment and update the dependencies.
+```
+venv\Scripts\activate.bat
+python -m pip install -r requirements.txt --upgrade
+```
+3. Update your configurations accordingly.
+```
+notepad .env
+notepad data\config.json
+```
+4. Run the updated bot.
+```
+python main.py
+```
+
 ## Create Windows Service (Coming Soon)
