@@ -20,7 +20,7 @@ This bot supports multiple servers. You do not need to utilize all the features 
 }
 ```
 ## Advanced Configuration
-**Additional Configuration:**
+**Additional Configuration**:
  - `QUERY_CHANNEL`: Channel ID that will post server query information.
  - `CONNECTION_CHANNEL`: Channel ID that will post the server connection logs.
  - `SERVER_PORT`: The connection port that will display in the query embed.
@@ -31,6 +31,9 @@ This bot supports multiple servers. You do not need to utilize all the features 
  - `enabled`: True/False statement for server shutdown schedule.
  - `times`: Set restart times based on the 24 hour clock.
  - `timezone`: Set your [timezone](https://gist.github.com/heyalexej/8bf688fd67d7199be4a1682b3eec7568) for the 24 hour clock.
+
+**Status Configuration**:
+ - `STATUS_TRACKING`: Toggles tracking total players online through the bots status.
 ```
 {
     "PALWORLD_SERVERS": {
@@ -48,7 +51,8 @@ This bot supports multiple servers. You do not need to utilize all the features 
         "enabled": false,
         "times": ["06:30", "18:30"],
         "timezone": "America/New_York"
-    }
+    },
+    "STATUS_TRACKING": false
 }
 ```
 ## What is a watchdog application?
