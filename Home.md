@@ -20,10 +20,11 @@ This bot supports multiple servers. You do not need to utilize all the features 
 }
 ```
 ## Advanced Configuration
-**Additional Configuration**:
+**Server Configuration**:
  - `QUERY_CHANNEL`: Channel ID that will post server query information.
  - `CONNECTION_CHANNEL`: Channel ID that will post the server connection logs.
  - `SERVER_PORT`: The connection port that will display in the query embed.
+ - `SERVER_SLOTS`: The total amount of players allowed on your server.
  - `WHITELIST_ENABLED`: True/False statement for enabling the whitelist.
 
 **Shutdown Configuration**:
@@ -32,8 +33,9 @@ This bot supports multiple servers. You do not need to utilize all the features 
  - `times`: Set restart times based on the 24 hour clock.
  - `timezone`: Set your [timezone](https://gist.github.com/heyalexej/8bf688fd67d7199be4a1682b3eec7568) for the 24 hour clock.
 
-**Status Configuration**:
+**Additional Configuration**:
  - `STATUS_TRACKING`: Toggles tracking total players online through the bots status.
+ - `PALGUARD_ACTIVE`: Enables PalGuard commands to be ran through the discord bot.
 ```
 {
     "PALWORLD_SERVERS": {
@@ -42,6 +44,7 @@ This bot supports multiple servers. You do not need to utilize all the features 
             "RCON_PORT": 25575,
             "RCON_PASS": "rcon_password",
             "SERVER_PORT": 8211,
+            "SERVER_SLOTS": 32,
             "QUERY_CHANNEL": 123456789,
             "CONNECTION_CHANNEL": 123456789,
             "WHITELIST_ENABLED": true
@@ -52,7 +55,8 @@ This bot supports multiple servers. You do not need to utilize all the features 
         "times": ["06:30", "18:30"],
         "timezone": "America/New_York"
     },
-    "STATUS_TRACKING": false
+    "STATUS_TRACKING": false,
+    "PALGUARD_ACTIVE": false
 }
 ```
 ## What is a watchdog application?
