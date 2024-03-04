@@ -9,9 +9,6 @@ python -m pip install setuptools
 ## JSONDecodeError: Expecting ',' 
  You messed up your `config.json`. You will need to overlook it and see where the , is missing or added to break it. You can always contact me to take a look.
 
-## Failed to decode base64
- You enabled the PalGuard `RCONbase64` and now need base64 rcon protocol. This is currently a work in progress. You'll need to contact me over discord or in my support server to get access to this new protocol.
-
 ## Unable to get local issuer certificate
 > Cannot connect to host discord.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')]
  This issue is a little more complicated to solve. There are several ways to resolve this and everyone's issue is different.
@@ -26,5 +23,7 @@ python -m pip install --upgrade certifi
     - Click `Connection is Secure`, then the little `Show Certificate` icon.
     - Inside the `Certificate Viewer: discord.com`, click on `Details`.
     - In the `Details` tab click `Baltimore CyberTrust Root`, export the `Baltimore CyberTrust Root.crt` and run it.
-
     - You will install the certificate then try launching the bot again and it should succeed.
+
+## Failed to decode base64
+ You enabled the PalGuard `RCONbase64` and now need base64 rcon protocol. This is currently a work in progress. You'll need to contact me over discord or in my support server to get access to this new protocol.
