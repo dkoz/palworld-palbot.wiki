@@ -1,4 +1,4 @@
-Welcome to the palworld-bot wiki!
+Welcome to the Palworld Palbot wiki page! Here are guides on how to setup and configure Palbot for your Palworld servers.
 
 ## Environment Variables `.env`
  - `BOT_TOKEN`: The token for your discord application.
