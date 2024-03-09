@@ -1,6 +1,6 @@
 Welcome to the palworld-bot wiki!
 
-## Environment Variables
+## Environment Variables `.env`
  - `BOT_TOKEN`: The token for your discord application.
  - `BOT_PREFIX`: The prefix that will be used for commands. Default: `!`
  - `BOT_ACTIVITY`: The text that displays in your bots activity on discord.
