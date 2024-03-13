@@ -58,7 +58,7 @@ python -m pip install -r requirements.txt --upgrade
 3. Update your configurations accordingly.
 ```
 notepad .env
-notepad data\config.json
+notepad config.json
 ```
 4. Run the updated bot.
 ```
