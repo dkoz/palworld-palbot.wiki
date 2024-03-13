@@ -34,8 +34,8 @@ nano .env
 ```
 5. Configure the server configuration
 ```
-cp data/config.json.example data/config.json
-nano data/config.json
+cp config.json.example config.json
+nano config.json
 ```
 6. Now run the bot.
 ```
