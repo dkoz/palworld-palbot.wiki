@@ -18,8 +18,8 @@ cd palworld-palbot
 cp .env.example .env
 nano .env
 
-cp data/config.json.example data/config.json
-nano data/config.json
+cp config.json.example config.json
+nano config.json
 ```
 4. Now you need to build the docker container and start it up.
 ```
