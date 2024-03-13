@@ -35,8 +35,8 @@ python -m pip install setuptools
 ```
 cp .env.example .env
 notepad .env
-cp data\config.json.example data\config.json
-notepad data/config.json
+cp config.json.example config.json
+notepad config.json
 ```
 7. Run the bot.
 ```
