@@ -75,3 +75,43 @@ A watchdog application is a specialized software tool that monitors the status o
  - Systemd
  - Windows Task Scheduler
  - Docker
+
+## Configuring Kits
+> You can find the `kits.json` in the `gamedata` folder.
+Configuring kits in Palbot is a fairly simple process. Just edit the `kits.json` and follow the examples below.
+
+**Basic Commands:**
+  - Pal: `givepal {steamid} Penguin 10`
+  - Egg: `giveegg {steamid} PalEgg_Fire_05`
+  - Item: `give {steamid} HandGun_Default_2 1`
+
+**Example Config:**
+```
+{
+    "Pal Starter Kit": {
+        "commands": [
+            "givepal {steamid} Kitsunebi 10",
+            "givepal {steamid} Penguin 10",
+            "givepal {steamid} Carbunclo 10",
+            "givepal {steamid} PinkCat 10"
+        ]
+    },
+    "Huge Egg Kit": {
+        "commands": [
+            "giveegg {steamid} PalEgg_Electricity_05",
+            "giveegg {steamid} PalEgg_Fire_05",
+            "giveegg {steamid} PalEgg_Water_05",
+            "giveegg {steamid} PalEgg_Dark_05",
+            "giveegg {steamid} PalEgg_Dragon_05",
+            "giveegg {steamid} PalEgg_Ice_05",
+            "giveegg {steamid} PalEgg_Leaf_05"
+        ]
+    },
+    "Handgun Kit": {
+        "commands": [
+            "give {steamid} HandGun_Default_2 1",
+            "give {steamid} HandgunBullet 250"
+        ]
+    }
+}
+```
