@@ -78,6 +78,7 @@ A watchdog application is a specialized software tool that monitors the status o
 
 ## Configuring Kits
 > You can find the `kits.json.template` in the `gamedata` folder.
+
 Configuring kits in Palbot is a fairly simple process. Just edit the `kits.json.template` and follow the examples below.
 
 Remember to rename it to kits.json after editing it.
