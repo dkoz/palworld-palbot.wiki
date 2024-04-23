@@ -12,6 +12,7 @@ mkdir c:/palbot; cd c:/palbot
 2. Clone the repository and install the requirements.
 ```
 git clone https://github.com/dkoz/palworld-palbot; cd palworld-palbot
+python -m pip install setuptools
 python -m pip install -r requirements.txt
 ```
 3. Configure the env variables and server configuration.
