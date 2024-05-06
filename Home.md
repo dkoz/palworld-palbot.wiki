@@ -76,6 +76,46 @@ A watchdog application is a specialized software tool that monitors the status o
  - Windows Task Scheduler
  - Docker
 
+## Configuring the Economy
+This is the base configuration for the economy.
+ - `enabled`: Enables the economy.
+ - `currency`: The name of your communities currency.
+ - `invite_reward`: Sets the amount of points awarded for inviting friends to the discord.
+ - `work_reward`: Sets the amount of points earned when using the work commands. Example: 20-50 points earned
+ - `work_timer`: The amount of seconds in between each command execution.
+ - `daily_reward`: The amount of points awarded when claiming their daily.
+ - `daily_timer`: The cool down timer for claiming their daily reward.
+ - `work_description`: Gives random prompts when using the work command.
+ - `role_bonuses`: Grants specified roles a percentage based bonus when using commands. Example: Server Boosters get 20% more points when working.
+ - `vote_enabled`: Enables voting support for `serverlist.gg`.
+ - `vote_slug`: The slug you set for your server.
+ - `vote_apikey`: The API key assigned to your server.
+ - `vote_reward`: The amount of points a user gets for voting every 12 hours.
+```
+    "ECONOMY_SETTINGS": {
+        "enabled": false,
+        "currency": "Points",
+        "invite_reward": 100,
+        "work_reward": [20, 50],
+        "work_timer": 360,
+        "daily_reward": 200,
+        "daily_timer": 86400,
+        "work_description": [
+            "Your Pals butchered the invaders and earned {earned_points} {currency}!",
+            "Anubis stumbled upon {earned_points} {currency} in the hot tub!",
+            "You crafted some ammo and earned {earned_points} {currency}."
+        ],
+        "role_bonuses": {
+            "Server Booster": 20,
+            "Regular": 10
+        },
+        "vote_enabled": false,
+        "vote_slug": "server_slug",
+        "vote_apikey": "api_key",
+        "vote_reward": 100
+    }
+```
+
 ## Configuring Kits
 > You can find the `kits.json.template` in the `gamedata` folder.
 
