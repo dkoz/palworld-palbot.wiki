@@ -123,6 +123,14 @@ Configuring kits in Palbot is a fairly simple process. Just edit the `kits.json.
 
 Remember to rename it to kits.json after editing it.
 
+**Config Options:**
+- `commands`: This allows you to customize what players will receive with that kit.
+- `description`: Sets the description of the kit in the economy shop.
+- `price`: Sets the price of the kit.
+  - Settings price to `0` will make it an admin only kit.
+- `votereward`: Whether you want the kit to be a claimable vote reward.
+  - `True`/`False` statement.
+
 **Basic Commands:**
   - Pal: `givepal {steamid} Penguin 10`
   - Egg: `giveegg {steamid} PalEgg_Fire_05`
@@ -137,7 +145,9 @@ Remember to rename it to kits.json after editing it.
             "givepal {steamid} Penguin 10",
             "givepal {steamid} Carbunclo 10",
             "givepal {steamid} PinkCat 10"
-        ]
+        ],
+        "description": "Gives you 10 of each of the 4 starter pals.",
+        "price": 50
     },
     "Huge Egg Kit": {
         "commands": [
@@ -148,13 +158,17 @@ Remember to rename it to kits.json after editing it.
             "giveegg {steamid} PalEgg_Dragon_05",
             "giveegg {steamid} PalEgg_Ice_05",
             "giveegg {steamid} PalEgg_Leaf_05"
-        ]
+        ],
+        "description": "Gives you 7 huge eggs.",
+        "price": 500
     },
     "Handgun Kit": {
         "commands": [
             "give {steamid} HandGun_Default_2 1",
             "give {steamid} HandgunBullet 250"
-        ]
+        ],
+        "description": "Gives you a handgun and 250 bullets.",
+        "price": 150
     }
 }
 ```
