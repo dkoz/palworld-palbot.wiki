@@ -31,12 +31,10 @@ venv\Scripts\activate.bat
 python -m pip install -r requirements.txt
 python -m pip install setuptools
 ```
-6. Configure the environment variables and server config.
+6. Configure the environment variables.
 ```
 cp .env.example .env
 notepad .env
-cp config.json.example config.json
-notepad config.json
 ```
 7. Run the bot.
 ```
@@ -58,7 +56,6 @@ python -m pip install -r requirements.txt --upgrade
 3. Update your configurations accordingly.
 ```
 notepad .env
-notepad config.json
 ```
 4. Run the updated bot.
 ```
