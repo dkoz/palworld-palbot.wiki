@@ -11,3 +11,30 @@ Welcome to the Palworld Palbot wiki page! Here are guides on how to setup and co
  - `en`: English
  - `es`: Spanish
  - `de`: German
+
+## Configuring Bot
+All configuration is done directly from discord now.
+
+**Server Configuration**:
+ - Utilize the `/addserver` command to add your server.
+   - `Server Name`: The name is just a unique identifier. Can be one or two words.
+   - `Server Host`: This is the host address to your server. Example: 127.0.0.1
+   - `RCON Port`: This is the assigned rcon port to your server.
+   - `Connection Port`: This is the port used to connect to your server. Example: 127.0.0.1:**8211**
+   - `Admin Password`: This is the password used to access admin command in-game and over RCON.
+ - Utilize the `/removeserver` to delete it from the bot.
+
+**Economy Configuration**: 
+ - Utilize the `/economyset settings` command to configure your economy.
+   - `Currency Name`: The name of your servers currency.
+   - `Invite Reward`: The amount of points earned from inviting someone to discord.
+   - `Mini Work Reward`: The minimum amount earned from working.
+   - `Maximum Work Reward`: The maximum amount earned from working.
+   - `Daily Reward`: The amount earned from your daily.
+ - Utilize the `/economyset timers` to configure economy timers.
+   - `Work Timer (Seconds)`: The amount of time between each work cycle.
+   - `Daily Timer (Seconds)`: The amount of time between each daily use.
+
+**Kits Configuration**:
+ - 
+   - 
