@@ -32,12 +32,7 @@ pip install -r requirements.txt
 cp .env.example .env
 nano .env
 ```
-5. Configure the server configuration
-```
-cp config.json.example config.json
-nano config.json
-```
-6. Now run the bot.
+5. Now run the bot.
 ```
 python main.py
 ```
