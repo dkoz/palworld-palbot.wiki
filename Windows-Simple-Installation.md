@@ -19,9 +19,6 @@ python -m pip install -r requirements.txt
 ```
 copy .env.example .env
 notepad .env
-
-copy config.json.example config.json
-notepad config.json
 ```
 4. Start the bot
 ```
