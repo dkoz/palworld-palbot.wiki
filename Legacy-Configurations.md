@@ -1,4 +1,4 @@
-This is the legacy configuration guide for v0.2.x
+This is the legacy configuration guide for **v0.2.x**.
 ## Configuring your `config.json`
 This bot supports multiple servers. You do not need to utilize all the features the bot has to offer. I will provide a basic and full feature configuration.
 
