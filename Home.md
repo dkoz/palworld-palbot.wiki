@@ -36,5 +36,9 @@ All configuration is done directly from discord now.
    - `Daily Timer (Seconds)`: The amount of time between each daily use.
 
 **Kits Configuration**:
- - 
-   - 
+ - Utilize the `/managekits` command to add or edit existing kits.
+   - `Kit Name`: The name of the kit.
+   - `Commands Example`: `["give {steamid} HandGun_Default_2 1", "give {steamid} HandgunBullet 250"]`
+   - `Description`: What you want the kit to say in the shop.
+   - `Price`: The price of your kit in the shop. Setting price to `0` hides it.
+ - Utilize the `/deletekit` command to delete a kit.
