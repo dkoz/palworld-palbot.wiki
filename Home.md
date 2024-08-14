@@ -46,3 +46,10 @@ All configuration is done directly from discord now.
    - `Description`: What you want the kit to say in the shop.
    - `Price`: The price of your kit in the shop. Setting price to `0` hides it.
  - Utilize the `/deletekit` command to delete a kit.
+
+## Translation Support
+Palbot now supports multiple languages and will rely on community support for translation. Translation files are location in the `i18n` folder or can find the default English template [here](https://github.com/dkoz/palworld-palbot/blob/main/i18n/en.json).
+
+**How to submit?**
+- You can translate the file and submit it in a pull request with 1 commit. Making multiple commits for a translation file will result in it being closed.
+- Submit it on my discord as a copy/paste or over a website like pastebin. I do not take files directly from people.
