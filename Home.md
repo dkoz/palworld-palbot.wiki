@@ -6,6 +6,7 @@ Welcome to the Palworld Palbot wiki page! Here are guides on how to setup and co
  - `BOT_ACTIVITY`: The text that displays in your bots activity on discord.
  - `BOT_LANGUAGE`: The desired language for your bot.
  - `STEAM_API_KEY`: Your Steam API key. Can be obtained from Steam's [dev page](https://steamcommunity.com/dev).
+ - `GUILD_WHITELIST`: Lets you whitelist your discord so bot can't be invited to others. 
 
 ## Supported Languages
  - `en`: English
