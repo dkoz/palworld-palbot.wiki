@@ -34,6 +34,9 @@ All configuration is done directly from discord now.
  - Utilize the `/economyset timers` to configure economy timers.
    - `Work Timer (Seconds)`: The amount of time between each work cycle.
    - `Daily Timer (Seconds)`: The amount of time between each daily use.
+ - Utilize the `/economyset misc` to configure miscellanea settings.
+   - `Work Description`: The text that will appear on `/work`.
+   - `Role Bonuses`: Roles that will be awarded bonus Points when utilizing commands. Percentage based.
 
 **Kits Configuration**:
  - Utilize the `/managekits` command to add or edit existing kits.
