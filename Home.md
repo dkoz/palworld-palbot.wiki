@@ -12,6 +12,7 @@ Welcome to the Palworld Palbot wiki page! Here are guides on how to setup and co
  - `en`: English
  - `es`: Spanish
  - `de`: German
+ - `br`: Brazilian Portuguese
 
 ## Configuring Bot
 All configuration is done directly from discord now.
