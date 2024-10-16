@@ -41,6 +41,8 @@ All configuration is done directly from discord now.
    - `Role Bonuses`: Roles that will be awarded bonus Points when utilizing commands. Percentage based.
 
 **Kits Configuration**:
+ - Use `/uploadkits` to import your old `kits.json` file to the bot.
+ - Use `/exportkits` to export your kits from the database.
  - Utilize the `/managekits` command to add or edit existing kits.
    - `Kit Name`: The name of the kit.
    - `Commands Example`: `["give {steamid} HandGun_Default_2 1", "give {steamid} HandgunBullet 250"]`
