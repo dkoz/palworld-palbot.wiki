@@ -1,4 +1,5 @@
 Welcome to the Palworld Palbot wiki page! Here are guides on how to setup and configure Palbot for your Palworld servers.
+> Wiki Updated: *10/17/2024*
 
 ## Environment Variables `.env`
  - `BOT_TOKEN`: The token for your discord application.
@@ -7,12 +8,6 @@ Welcome to the Palworld Palbot wiki page! Here are guides on how to setup and co
  - `BOT_LANGUAGE`: The desired language for your bot.
  - `STEAM_API_KEY`: Your Steam API key. Can be obtained from Steam's [dev page](https://steamcommunity.com/dev).
  - `GUILD_WHITELIST`: Lets you whitelist your discord so bot can't be invited to others. 
-
-## Supported Languages
- - `en`: English
- - `es`: Spanish
- - `de`: German
- - `br`: Brazilian Portuguese
 
 ## Configuring Bot
 All configuration is done directly from discord now.
@@ -39,6 +34,10 @@ All configuration is done directly from discord now.
  - Utilize the `/economyset misc` to configure miscellanea settings.
    - `Work Description`: The text that will appear on `/work`.
    - `Role Bonuses`: Roles that will be awarded bonus Points when utilizing commands. Percentage based.
+ - Utilize the `/economyset vote` to configure the vote settings for `serverlist.gg`
+   - `Vote Slug`: The slugs for your server name. Example: `123456-servername`
+   - `Vote API Key`: This is the **Server Key** provided to your by the voting website.
+   - `Vote Reward`: This is how many points you want to award when someone votes.
 
 **Kits Configuration**:
  - Use `/uploadkits` to import your old `kits.json` file to the bot.
@@ -55,4 +54,10 @@ Palbot now supports multiple languages and will rely on community support for tr
 
 **How to submit?**
 - You can translate the file and submit it in a pull request with 1 commit. Making multiple commits for a translation file will result in it being closed.
-- Submit it on my discord as a copy/paste or over a website like pastebin. I do not take files directly from people.
+- Submit it on my discord as a copy/paste or over a website like pastebin or my [paste server](https://paste.kozejin.dev/). I do not take files directly from people.
+
+**Supported Languages**
+ - `en`: English
+ - `es`: Spanish
+ - `de`: German
+ - `br`: Brazilian Portuguese
