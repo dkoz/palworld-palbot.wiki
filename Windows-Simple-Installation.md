@@ -1,6 +1,6 @@
 ## Requirements
-* [Python 3.10+](https://www.python.org/downloads/)
-* [Github](https://desktop.github.com)
+* [Python 3.11+](https://www.python.org/downloads/)
+* [Git](https://gitforwindows.org/)
 
 ## Installation (Windows)
 If `python` from my instructions does not work, try `py` for the commands.
