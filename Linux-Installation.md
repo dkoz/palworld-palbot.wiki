@@ -5,7 +5,7 @@ sudo apt update
 ```
 2. Install the dependencies.
 ```
-sudo apt install python3.10 python3.10-venv python3.10-dev git virtualenv nano
+sudo apt install python3.11 python3.11-venv python3.11-dev git virtualenv nano
 ```
 
 ## Installation (Linux)
@@ -25,6 +25,7 @@ cd palworld-bot
 ```
 virtualenv venv
 source venv/bin/activate
+pip install setuptools
 pip install -r requirements.txt
 ```
 4. Configure the environment variables and server configuration.
