@@ -1,3 +1,5 @@
+This is a installation guide for Ubuntu 22.04
+
 ## Install Dependencies
 1. Update the package list.
 ```
