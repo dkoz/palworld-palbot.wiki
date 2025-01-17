@@ -1,5 +1,5 @@
 Welcome to the Palworld Palbot wiki page! Here are guides on how to setup and configure Palbot for your Palworld servers.
-> Wiki Updated: *10/17/2024*
+> Wiki Updated: *01/17/2025*
 
 ## Environment Variables `.env`
  - `BOT_TOKEN`: The token for your discord application.
@@ -52,6 +52,10 @@ All configuration is done directly from discord now.
    - `Description`: What you want the kit to say in the shop.
    - `Price`: The price of your kit in the shop. Setting price to `0` hides it.
  - Utilize the `/deletekit` command to delete a kit.
+
+**Pal Game Configuration**:
+ - Utilize the `/gamesettings core` to configure core Pal Game settings.
+ - Utilize the `/gamesettings adventure` to configure adventure settings for Pal Game.
 
 ## Translation Support
 Palbot now supports multiple languages and will rely on community support for translation. Translation files are location in the `i18n` folder or can find the default English template [here](https://github.com/dkoz/palworld-palbot/blob/main/i18n/en.json).
