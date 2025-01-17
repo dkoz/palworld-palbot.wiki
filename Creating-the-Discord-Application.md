@@ -24,18 +24,18 @@ This section covers the process of creating a Discord application, inviting the 
 
 ## Making Your Bot Private
 
-1. **Install Settings**
+1. **Install Settings**:  
  In the `Installation` tab:
    - Set the `Install Link` dropdown to `None`.
    - Uncheck `User Install` and `Guild Install` to prevent users from inviting your bot on discord.
 
-2. **Bot Settings**
+2. **Bot Settings**:  
  In the `Bot` tab:
    - Disable the `Public Bot` option so that only you can invite your bot to a server.
 
 ## Inviting the Bot to Your Server
 
-1. **Generate Invite Link**  
+1. **Generate Invite Link**: 
  In the `OAuth2` tab:
    - Under `Scopes`, select `bot`.
    - Under `Bot Permissions`, select the permissions your bot needs.
