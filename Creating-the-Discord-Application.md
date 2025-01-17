@@ -22,6 +22,17 @@ This section covers the process of creating a Discord application, inviting the 
    - `SERVER MEMBERS INTENT`: For operations related to server members.
    - `MESSAGE CONTENT INTENT`: If your bot needs to read message content.
 
+## Making Your Bot Private
+
+1. **Install Settings**
+ In the `Installation` tab:
+   - Set the `Install Link` dropdown to `None`.
+   - Uncheck `User Install` and `Guild Install` to prevent users from inviting your bot on discord.
+
+2. **Bot Settings**
+ In the `Bot` tab:
+   - Disable the `Public Bot` option so that only you can invite your bot to a server.
+
 ## Inviting the Bot to Your Server
 
 1. **Generate Invite Link**  
