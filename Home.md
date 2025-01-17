@@ -57,6 +57,16 @@ All configuration is done directly from discord now.
  - Utilize the `/gamesettings core` to configure core Pal Game settings.
  - Utilize the `/gamesettings adventure` to configure adventure settings for Pal Game.
 
+**Pal Chat Configuration**:
+ - `CHATLOG_PATH`: Set your palguard logs path in the `.env` file:
+   - Example: `c:\path\to\server\Pal\Binaries\Win64\palguard\logs`
+ - `CHATLOG_WEBHOOKURL`: Set your webhook url which will be used to send the messages:
+   - Example: `https://discord.com/api/webhooks/12345678910`
+ - `CHATLOG_CHANNEL`: Copy the ID for the channel that will be used to broadcast messages.
+   - Example: `12345678910`
+ - `CHATLOG_SERVERNAME`: The unique name you set for your server on the bot and is used in the selection of commands.
+   - Example: `Paltopia`
+
 ## Translation Support
 Palbot now supports multiple languages and will rely on community support for translation. Translation files are location in the `i18n` folder or can find the default English template [here](https://github.com/dkoz/palworld-palbot/blob/main/i18n/en.json).
 
