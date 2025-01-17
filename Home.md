@@ -8,6 +8,10 @@ Welcome to the Palworld Palbot wiki page! Here are guides on how to setup and co
  - `BOT_LANGUAGE`: The desired language for your bot.
  - `STEAM_API_KEY`: Your Steam API key. Can be obtained from Steam's [dev page](https://steamcommunity.com/dev).
  - `GUILD_WHITELIST`: Lets you whitelist your discord so bot can't be invited to others. 
+ - `CHATLOG_PATH`: Lets you set the file path to the Palguard logs.
+ - `CHATLOG_WEBHOOKURL`: Defines the webhook url used to send in-game chat messages to discord.
+ - `CHATLOG_CHANNEL`: Set the channel to broadcast your messages to.
+ - `CHATLOG_SERVERNAME`: Name of the server your chat will be broadcasted to.
 
 ## Configuring Bot
 All configuration is done directly from discord now.
