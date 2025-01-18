@@ -9,7 +9,7 @@
 > Use `⊞ Win + R` keys to open the `Run` window, then type `Powershell`.
 ```
 winget install -e --id Notepad++.Notepad++
-winget install -e --id Python.Python.3.10
+winget install -e --id Python.Python.3.11
 winget install --id Git.Git
 ```
 2. Make a directory for your bot.
