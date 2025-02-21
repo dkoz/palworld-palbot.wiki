@@ -23,7 +23,8 @@ All configuration is done directly from discord now.
    - `RCON Port`: This is the assigned rcon port to your server.
    - `Connection Port`: This is the port used to connect to your server. Example: 127.0.0.1:**8211**
    - `Admin Password`: This is the password used to access admin command in-game and over RCON.
- - Utilize the `/removeserver` to delete it from the bot.
+ - Utilize the `/removeserver` command to delete it from the bot.
+ - Utilize the `/editserver` command to edit an existing server.
 
 **Economy Configuration**: 
  - Utilize the `/economyset settings` command to configure your economy.
