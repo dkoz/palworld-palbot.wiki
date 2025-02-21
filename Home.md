@@ -26,6 +26,12 @@ All configuration is done directly from discord now.
  - Utilize the `/removeserver` command to delete it from the bot.
  - Utilize the `/editserver` command to edit an existing server.
 
+**Utility Commands**:
+ - Utilize the `/query add` command to create an embed that monitors players and server information.
+ - Utilize the `/query remove` command to remove the active queried server.
+ - Utilize the `/eventlogs` to monitor players joining/leaving the server.
+ - Utilize the `/removelogs` to stop monitoring the server.
+
 **Economy Configuration**: 
  - Utilize the `/economyset settings` command to configure your economy.
    - `Currency Name`: The name of your servers currency.
