@@ -1,5 +1,5 @@
 Welcome to the Palworld Palbot wiki page! Here are guides on how to setup and configure Palbot for your Palworld servers.
-> Wiki Updated: *01/17/2025*
+> Wiki Updated: *02/21/2025*
 
 ## Environment Variables `.env`
  - `BOT_TOKEN`: The token for your discord application.
@@ -14,7 +14,7 @@ Welcome to the Palworld Palbot wiki page! Here are guides on how to setup and co
  - `CHATLOG_SERVERNAME`: Name of the server your chat will be broadcasted to.
 
 ## Configuring Bot
-All configuration is done directly from discord now.
+All configuration is done directly from discord now. Please utilize the `/help` command to see all available commands.
 
 **Server Configuration**:
  - Utilize the `/addserver` command to add your server.
@@ -58,6 +58,7 @@ All configuration is done directly from discord now.
    - `Commands Example`: `["give {steamid} HandGun_Default_2 1", "give {steamid} HandgunBullet 250"]`
    - `Description`: What you want the kit to say in the shop.
    - `Price`: The price of your kit in the shop. Setting price to `0` hides it.
+   - `Category`: The category of the kit you're creating. This will appear as an option in the shop.
  - Utilize the `/deletekit` command to delete a kit.
 
 **Pal Game Configuration**:
