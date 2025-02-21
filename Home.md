@@ -83,7 +83,9 @@ Palbot now supports multiple languages and will rely on community support for tr
 - Submit it on my discord as a copy/paste or over a website like pastebin or my [paste server](https://paste.kozejin.dev/). I do not take files directly from people.
 
 **Supported Languages**
- - `en`: English
- - `es`: Spanish
- - `de`: German
- - `br`: Brazilian Portuguese
+ - `en-US`: English
+ - `es-ES`: Spanish
+ - `de-DE`: German
+ - `pt-BR`: Brazilian Portuguese
+ - `ja-JP`: Japanese
+ - `fr-FR`: French
